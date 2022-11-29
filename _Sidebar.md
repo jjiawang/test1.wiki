@@ -1,5 +1,5 @@
 Create a new side bar
 
-list1
-list2
-list3
+<li>list1
+<li>list2
+<li>list3
