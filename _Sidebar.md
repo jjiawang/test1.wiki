@@ -1,4 +1,4 @@
-Create a new side bar
+Return to Home page
 
 <li>list1
 <li>list2
